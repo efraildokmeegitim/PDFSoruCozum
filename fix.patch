@@ -1,0 +1,14 @@
+--- lib/features/tools/presentation/widgets/floating_calculator.dart
++++ lib/features/tools/presentation/widgets/floating_calculator.dart
+@@ -235,9 +235,11 @@
+                   )
+                 ],
+               ),
+             ),
+           ),
+         ),
+       ),
++      ),
++    );
+   }
+ }

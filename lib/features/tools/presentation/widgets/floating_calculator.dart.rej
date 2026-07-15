@@ -1,0 +1,14 @@
+--- floating_calculator.dart
++++ floating_calculator.dart
+@@ -235,9 +235,11 @@
+                   )
+                 ],
+               ),
+             ),
+           ),
+         ),
+       ),
++      ),
++    );
+   }
+ }
